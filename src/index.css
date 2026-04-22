@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #16A34A;
+  --color-accent: #F59E0B;
+  --color-savanna-dark: #111827;
+  --color-savanna-surface: #F9FAFB;
+  --color-savanna-secondary: #6B7280;
+  --color-savanna-border: #E5E7EB;
+  --color-savanna-danger: #DC2626;
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-savanna-surface text-savanna-dark antialiased;
+  }
+}
